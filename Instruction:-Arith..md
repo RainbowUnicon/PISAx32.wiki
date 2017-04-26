@@ -1,4 +1,4 @@
-# Arithmetic Instructions
+# General
 ## Opcode Format
 ### Syntax:
 CCCC IIIII Z DDDDD L SSSSSSSSSSSSSSSS
@@ -33,3 +33,33 @@ S: Source
 * It is not recommended to use different types for _src_ and _dest_. (WARNING)
 * If B is used, Z bit will be set.
 * If B is used, and _src_ is immediate greater than 256, than NOP will be generated. (WARNING)
+
+# Instruction Specific
+## ADD
+### Detail:
+* Carry will be stored in high bit register.
+
+## SUB
+### Detail:
+* Carry will be stored in high bit register.
+
+## DIV
+## MUL
+### Detail:
+* If Z bit is 0 and the result is greater than 2^32-1, then the high bit will be stored in high bit register.   
+* If Z bit is 1 and the result is greater than 2^8-1, then the high bit will be stored in high bit register.  
+
+## MOD
+### Detail:
+* If the type of this instruction is float, NOP will be generated instead. 
+
+## ASR
+### Detail:
+* If the type of this instruction is float, NOP will be generated instead. 
+
+## ASL
+### Detail:
+* If the type of this instruction is float, NOP will be generated instead.
+
+## CMP
+
