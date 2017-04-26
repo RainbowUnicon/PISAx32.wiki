@@ -1,7 +1,7 @@
 # General
 ## Opcode Format
 ### Syntax:
-CCCC IIIII Z DDDDD L SSSSSSSSSSSSSSSS
+CCCC IIIII TT DDDDD SSSSSSSSSSSSSSSS
 ### Where:
 C: Condition
 I: Instruction
@@ -13,7 +13,7 @@ S: Source
 * If Z = 0, instruction will only consider last 8 bits of destination and source.
 * If Z = 1, instruction will consider whole 32 bits of destination and source.
 * If L = 0, source will be register.
-* IF L - 0, source will be immediate.
+* IF L = 0, source will be immediate.
 * If source is register, then last 5 bits will be used.
 
 ## Assembly Format
