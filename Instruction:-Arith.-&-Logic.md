@@ -62,19 +62,19 @@ Multiply source and destination values.
 ### Description:
 Modulus destination value with source value.
 ### Detail:
-* If the type of this instruction is float, NOP will be generated instead. 
+* The type of this instruction will be always integer. 
 
 ## ASR
 ### Description:
 Arithmetic shift right by source value on destination value.
 ### Detail:
-* If the type of this instruction is float, NOP will be generated instead. 
+* The type of this instruction will be always integer.
 
 ## ASL
 ### Description:
 Arithmetic shift left by source value on destination value.
 ### Detail:
-* If the type of this instruction is float, NOP will be generated instead.
+* The type of this instruction will be always integer. 
 
 ## CMP
 ### Description:
