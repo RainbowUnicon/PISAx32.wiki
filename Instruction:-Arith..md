@@ -36,30 +36,47 @@ S: Source
 
 # Instruction Specific
 ## ADD
+### Description:
+Add source and destination values
 ### Detail:
 * Carry will be stored in high bit register.
 
 ## SUB
+### Description:
+Subtract source value from destination value.
 ### Detail:
 * Carry will be stored in high bit register.
 
 ## DIV
+### Description:
+Divide destination with source value.
+
 ## MUL
+### Description:
+Multiply source and destination values.
 ### Detail:
 * If Z bit is 0 and the result is greater than 2^32-1, then the high bit will be stored in high bit register.   
 * If Z bit is 1 and the result is greater than 2^8-1, then the high bit will be stored in high bit register.  
 
 ## MOD
+### Description:
+Modulus destination value with source value.
 ### Detail:
 * If the type of this instruction is float, NOP will be generated instead. 
 
 ## ASR
+### Description:
+Arithmetic shift right by source value on destination value.
 ### Detail:
 * If the type of this instruction is float, NOP will be generated instead. 
 
 ## ASL
+### Description:
+Arithmetic shift left by source value on destination value.
 ### Detail:
 * If the type of this instruction is float, NOP will be generated instead.
 
 ## CMP
+### Description:
+Subtract destination value with source value and set corresponding flag values. (It doesn't change destination value)
 
