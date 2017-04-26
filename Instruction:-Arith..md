@@ -28,7 +28,7 @@ S: Source
 * If _src_ is a register, L bit won't be set.
 * If _src_ is a 16 bit immediate, L bit will set.
 * If the type of _dest_ is integer, instruction will be considered as integer type.
-* If the type of _src_ is float, instruction will be considered as float type.
+* If the type of _dest_ is float, instruction will be considered as float type.
 * Any immediate will be considered as integer type.
 * It is not recommended to use different types for _src_ and _dest_. (WARNING)
 * If B is used, Z bit will be set.
