@@ -54,4 +54,18 @@ Copy the value in source to destination.
 Store the value in destination register to the address in source register.
 ### Detail: 
 * In assembly syntax, aux can be {B|L}. If aux is not set, then it will be considered as "L"
+* If aux = B, then aux bit will be set.
+* If aux = L, then aux bit won't be set.
+* If aux bit = 0, then whole 32 bits value will be stored in memory.
+* If aux bit = 1, then only last 8 bit will be stored in memory.
+
+## LOD
+### Description:
+Load the value at the address in source register to the destination register.
+### Detail:
+* In assembly syntax, aux can be {B|L}. If aux is not set, then it will be considered as "L"
+* If aux = B, then aux bit will be set.
+* If aux = L, then aux bit won't be set.
+* If aux bit = 0, then whole 32 bits value will be loaded from memory.
+* If aux bit = 1, then only last 8 bit will be loaded from memory.
 
