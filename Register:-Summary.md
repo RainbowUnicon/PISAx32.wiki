@@ -4,9 +4,9 @@ R0   |PC     | System     |00000    |  Int.  | Program Counter
 R1   |LR     | System     |00001    |  Int.  | Link Register
 R2   |SYS0   | System     |00010    |  Int.  | System Register #0
 R3   |SYS1   | System     |00011    |  Int.  | System Register #1
-R4   |SP     | System     |00100    |  Int.  | Stack Pointer 
-R5   |X0     | System     |00101    |  Int.  | Script Register #0
-R6   |X1     | System     |00110    |  Int.  | Script Register #1
+R3   |SYS2   | System     |00100    |  Int.  | System Register #2
+R4   |SP     | System     |00101    |  Int.  | Stack Pointer 
+R5   |SSP    | System     |00110    |  Int.  | System Stack Pointer
 R7   |FLAG   | System     |00111    |  Int.  | Flag Register
 R8   |I0     | Scalar (I) |01000    |  Int.  | Integer Register #0: Argument #0
 R9   |I1     | Scalar (I) |01001    |  Int.  | Integer Register #1: Argument #1
