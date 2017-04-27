@@ -1,14 +1,14 @@
 # General
 ## Opcode Format
 ### Syntax:
-CCCC IIIII Z DDDDD L SSSSSSSSSSSSSSSS
+CCCC IIIII Z L DDDDD SSSSSSSSSSSSSSSS
 ### Where:
-C: Condition
-I: Instruction
-Z: Size Bit
-D: Destination
-L: Immediate Bit
-S: Source 
+* C: Condition
+* I: Instruction
+* Z: Size Bit
+* L: Immediate Bit
+* D: Destination
+* S: Source 
 ### Detail:
 * If Z = 0, instruction will only consider last 8 bits of destination and source.
 * If Z = 1, instruction will consider whole 32 bits of destination and source.
