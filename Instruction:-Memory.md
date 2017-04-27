@@ -3,12 +3,12 @@
 ### Syntax:
 CCCC IIIII A L DDDDD SSSSSSSSSSSSSSSS
 ### Where:
-C: Condition
-I: Instruction
-A: Auxiliary Bit
-L: Immediate Bit
-D: Destination
-S: Source 
+* C: Condition
+* I: Instruction
+* A: Auxiliary Bit
+* L: Immediate Bit
+* D: Destination
+* S: Source 
 ### Detail:
 * Auxiliary bit will be instruction specific.
 * If L = 0, source will be register.
@@ -35,7 +35,20 @@ S: Source
 ### Description:
 Copy the value in source to destination.
 ### Detail:
-* If opcode = 0
+* In Assembly syntax, aux can be {L|H|B|C}.
+* If instruction bits ends with 0 and Auxiliary bit is 0, instruction will be MOVL.
+* If instruciton bits ends with 0 and Auxiliary bit is 1, instruction will be MOVH.
+* If instruction bits ends with 1 and Auxiliary bit is 1, instruction will be MOVB.
+* If instruction bits ends with 1 and Auxiliary bit is 1, instruction will be MOVC.
+* MOVL copies entire register value to the destination.
+* MOVH copies the last 16 bits of the source register value to the destination.
+* MOVB copies the last 8 bits of the source register value to the destination.
+* MOVC copies and "cast" the value in source register to the destination.
+    * Integer register -> Integer register: Same as MOVL (WARNING)
+    * Integer register -> Float register: Cast the integer value to float. (similar to C++ cast operation)
+    * Float register -> integer register: Cast the float value to integer. (similar to C++ cast operation)
+    * Float register -> Float register: Same as MOVL (WARNING) 
+
 
 ## SUB
 ### Description:
