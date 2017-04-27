@@ -1,7 +1,7 @@
 # General
 ## Opcode Format
 ### Syntax:
-CCCC Z IIIII L DDDDD SSSSSSSSSSSSSSSS
+CCCC Z L IIIII DDDDD SSSSSSSSSSSSSSSS
 ### Where:
 C: Condition
 I: Instruction
