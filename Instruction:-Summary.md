@@ -5,7 +5,7 @@ TRAP        | System. | 0000 1 | Unary
 B           | Control.| 0001 0 | Unary
 BR          | Control.| 0001 1 | Unary
 MOV         | Memory. | 001 00 | Binary
-CST         | Memory. | 001 01 | Binary
+MOV         | Memory. | 001 01 | Binary
 LOD         | Memory. | 001 10 | Binary
 STO         | Memory. | 011 11 | Binary
 NOT         | Logic.  | 01 000 | Binary
