@@ -35,7 +35,7 @@ CCCC IIIII A L DDDDD SSSSSSSSSSSSSSSS
 ### Description:
 Copy the value in source to destination.
 ### Detail:
-* In Assembly syntax, aux can be {L|H|B|C}.
+* In Assembly syntax, aux can be {L|H|B|C}.If aux is not set, then it will be consder as "L".
 * If instruction bits ends with 0 and Auxiliary bit is 0, instruction will be MOVL.
 * If instruciton bits ends with 0 and Auxiliary bit is 1, instruction will be MOVH.
 * If instruction bits ends with 1 and Auxiliary bit is 1, instruction will be MOVB.
@@ -49,43 +49,9 @@ Copy the value in source to destination.
     * Float register -> integer register: Cast the float value to integer. (similar to C++ cast operation)
     * Float register -> Float register: Same as MOVL (WARNING) 
 
-
-## SUB
+## STO
 ### Description:
-Subtract source value from destination value.
-### Detail:
-* Carry will be stored in high bit register.
-
-## DIV
-### Description:
-Divide destination with source value.
-
-## MUL
-### Description:
-Multiply source and destination values.
-### Detail:
-* If Z bit is 0 and the result is greater than 2^32-1, then the high bit will be stored in high bit register.   
-* If Z bit is 1 and the result is greater than 2^8-1, then the high bit will be stored in high bit register.  
-
-## MOD
-### Description:
-Modulus destination value with source value.
-### Detail:
-* The type of this instruction will be always integer. 
-
-## ASR
-### Description:
-Arithmetic shift right by source value on destination value.
-### Detail:
-* The type of this instruction will be always integer.
-
-## ASL
-### Description:
-Arithmetic shift left by source value on destination value.
-### Detail:
-* The type of this instruction will be always integer. 
-
-## CMP
-### Description:
-Subtract destination value with source value and set corresponding flag values. (It doesn't change destination value)
+Store the value in destination register to the address in source register.
+### Detail: 
+* In assembly syntax, aux can be {B|L}. If aux is not set, then it will be considered as "L"
 
