@@ -1,16 +1,18 @@
 # General
 ## Opcode Format
 ### Syntax:
-CCCC IIIIII L DDDDD SSSSSSSSSSSSSSSS
+CCCC IIIII A L DDDDD SSSSSSSSSSSSSSSS
 ### Where:
 C: Condition
 I: Instruction
-D: Destination
+A: Auxiliary Bit
 L: Immediate Bit
+D: Destination
 S: Source 
 ### Detail:
+* Auxiliary bit will be instruction specific.
 * If L = 0, source will be register.
-* If L = 0, source will be immediate.
+* If L = 1, source will be immediate.
 * If source is register, then last 5 bits will be used.
 
 ## Assembly Format
